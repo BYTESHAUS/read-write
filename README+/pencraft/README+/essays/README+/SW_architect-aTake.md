@@ -235,6 +235,10 @@ Neither _**guru**_, _**dev&nbsp;tsar**_ nor <b><i>C<samp>hief</samp> P<samp>rogr
 &nbsp; &nbsp;<sup>👩‍👦‍👦</sup> <samp>The tops of progressive platforms may be titled _architects_ or _leads_, but all of them show fluent coding skills at presentations.</samp>\
 &nbsp; &nbsp;<sup>🎦🔨</sup> <samp>Quotes provided by <sub>[![IMDb](https://img.shields.io/badge/IMDb-F5C518?logo=imdb&logoColor=000)](https://www.imdb.com/title/tt0234215/quotes/?ref_=tt_trv_qu)</sub>.</samp>
 
+<h1 align="center">Epilogue</h1>
+
+🚧 As vision of abstraction diespersion
+
 <table><tr></tr><tr>
  <td>☝️</td><td>This essay doesn't split <i>architecture</i> and <i>design</i> (as everything over particular and imaginary applications/systems/constructions) while
 <a href="../../../../software/ArcDeco/README+/01.Rationale/README.md"><img alt="&nbsp;Arc Deco" src="../../../../_rsc/_img/ArcDeco/ArcDeco-bar-14px_rounded.png" 
