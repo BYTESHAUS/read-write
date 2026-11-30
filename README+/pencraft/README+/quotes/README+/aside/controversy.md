@@ -1,4 +1,4 @@
-# &Qopf;uotes > Backshelve &nbsp;&mdash;&nbsp; 🔥C<samp>ONTROVERSY</samp>
+# &Qopf;uotes > Backshelve &nbsp;&larr;&nbsp; 🔥C<samp>ONTROVERSY</samp>
 
 > **Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program.**\
 [Linus Torvalds](../contributors/README.md#Linus-Torvalds)
@@ -24,7 +24,7 @@ Derogatory and illogical. Finding expert developers who can save a failing proje
 
 ## Idealism
 
-> **Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live.** Code for readability.\
+> **Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live.** Code for readability.
 _John F. Woods_, /comp.lang.c++/, 1991
 
 This accidental quote in a newsgroup became one of the most cited in IT (often for fun). Unrealistic and excessive "always" (harmful and wrong) demotivates aspiration to [quality code](../../../../../software/QA/README+/code-quality.md).
@@ -92,7 +92,7 @@ ___________
 
 </details>
 
-It suffies to say that OOP/OOD prevailed in software development then and remains prevalent today.
+It suffices to say that OOP/OOD prevailed in software development then and remains prevalent today.
 
 ## Bad advice
 
@@ -101,9 +101,9 @@ It suffies to say that OOP/OOD prevailed in software development then and remain
 > **Plot is the last resort of bad writers.**\
 _Stephen Edwin King_
 
-Whether one has read books by Mr. King or not, likes them or not, the indisputable fact is that he remains an incredibly prolific author of bestselling stuff for decades (and a worthy person).
+Whether one has read books by Mr. King or not, likes them or not, the indisputable fact is that he has remained an incredibly prolific author of bestselling stuff for decades (and a worthy person).
 
-Following this and his other conclusions for authoring is like teaching a kid to ride a city bike from downhill champions.\
+Following this and other conclusions for authoring is like teaching a kid to ride a city bike from downhill champions.
 ___________
 
 > **The only bad/stupid question is the one that wasn’t asked.**\
