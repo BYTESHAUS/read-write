@@ -5,7 +5,7 @@
 
 The essence of architecture appeared with constructions more extravagant and durable than a hut of piled branches &thinsp;&ndash;&thinsp; namely, with megaliths.
 
-### Unknown ancient Hellenes used to be so prominent at building sites that their impressed observers gasped "<i>architect!</i>"<sup>🏛️</sup> &thinsp;&ndash;&thinsp; the term endured and was romanized to <i>architecture</i> centuries later.
+### Some ancient Hellenes were so prominent at building sites that their impressed observers couldn't help gasping: &ascr;&rscr;&cscr;&hscr;&iscr;&tscr;&escr;&cscr;&tscr;<i>!</i><sup><span title="G.O.A.T.">🏛️</span></sup> &thinsp;&ndash;&thinsp; the term caught on, and was romanized to <i>architecture</i> centuries later.
 
 Next, ages passed till the art of immobile acknowledged and methodized architects as a detached trade &thinsp;&ndash;&thinsp; 
 refined craftsmen, exempt from chores and narrow-profile burdens to focus on vision, design, blueprints, aesthetics, and their presentation.
@@ -52,7 +52,7 @@ However, the goal is to define operating wholes quickly rather than ripen aesthe
  <a href="https://en.wikipedia.org/wiki/Design_Patterns"><img src="../../../../_rsc/_img/snap/media/books/DesignPattern_GangOfFour_1994.jpg" alt="&nbsp;Design Patterns" 
             title="&nbsp;DESIGN PATTERNS&#013;&#010;&nbsp;Elements of Reusable&#013;&#010;&nbsp;Object-Oriented Software&#013;&#010;___________&#013;&#010;&nbsp;Gang of Four&#013;&#010;&nbsp;Addison-Wesley Professional, 1994" /></a></td></tr></table>
   
-## ... but diffs are bigger
+<h2 align="center"> ... but diffs are bigger</h2>
 
 <p align="right"><b><code>IF</code></b>&nbsp;«Architecture is a frozen music.»<br />
 (<i>Arthur Schopenhauer</i>, 1788-1860)<br />
