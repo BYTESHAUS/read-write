@@ -14,9 +14,9 @@ The punching technology and its carton carrier survived as coursework at my univ
                         
 ## The Task
       
-It was an exercise in PL/I&thinsp;<sup>🔢</sup>&thinsp;&ndash;&thinsp; output a curve of an assigned function (a variant of $`ax^2 + bx + c`$ was mine). And the <i>output</i> meant <b>direct to the line printer</b> using teletype symbols for <samp>X/Y</samp> axes and the graph.
+It was an exercise in PL/I&thinsp;<sup>🔢</sup>&thinsp;&ndash;&thinsp; output a curve of an assigned function (a variant of $`ax^2 + bx + c`$ was mine). And the <i>output</i> meant <b>direct to the line printer</b> using teletype symbols for **`X/Y`** axes and the graph.
 
-Believe it or not, this story had no electronic display.
+(Believe it or not, there was no electronic display in this story.)
 
 &nbsp; <sup>🔢</sup>&nbsp;<samp>IBM's procedural <a href="https://en.wikipedia.org/wiki/PL/I">Programming Language One</a></samp><sup><b>w</b></sup><br />
 &nbsp; &nbsp;(<code><b>PL/1</b>, <b>DB2</b>, <b>OS/2</b>, <b>Type-III</b>, <b>BS12</b>,</code> ... this Blue Giant was the lord of imagination and naming.)</samp>
