@@ -5,7 +5,7 @@
 
 The essence of architecture appeared with constructions more extravagant and durable than a hut of piled branches &thinsp;&ndash;&thinsp; namely, with megaliths.
 
-### Some ancient Hellenes were so prominent at building sites that their impressed observers couldn't help gasping: &ascr;&rscr;&cscr;&hscr;&iscr;&tscr;&escr;&cscr;&tscr;<i>!</i><sup><span title="G.O.A.T.">🏛️</span></sup> &thinsp;&ndash;&thinsp; the term caught on, and was romanized to <i>architecture</i> centuries later.
+### Some ancient Hellenes were so prominent at building sites that their impressed observers couldn't help gasping: &ascr;&rscr;&cscr;&hscr;&iscr;&tscr;&escr;&cscr;&tscr;<i>!</i><sup><span title=" chief builder">🏛️</span></sup> &thinsp;&ndash;&thinsp; the term caught on, and was romanized to <i>architecture</i> centuries later.
 
 Next, ages passed till the art of immobile acknowledged and methodized architects as a detached trade &thinsp;&ndash;&thinsp; 
 refined craftsmen, exempt from chores and narrow-profile burdens to focus on vision, design, blueprints, aesthetics, and their presentation.
@@ -131,14 +131,13 @@ Extravagant (and still working) IT features are available for every developer; h
 
 <p dir=rtl><samp>"<b>.I AM THE ARCHITECT</b>"</samp><br /><sup>🎦</sup><i>The Architect</i><br/>Dr. Freud looking character)<br/>(of <i>The Matrix Reloaded</i>, 2003</p>
 
-Contrary to the evolution of building **programming disperses the classical figure of the architect** &ndash; allowing and demanding from **everybody** to <mark>zoom IN</mark> implementation details and <mark>zoom OUT</mark> concepts (up to top design).<sup>🔎</sup>
-
+### Contrary to the evolution of building **<mark>programming disperses the classical figure of the architect</mark>** &ndash; allowing and demanding from **everybody** to <mark>zoom IN</mark> implementation details and <mark>zoom OUT</mark> concepts (up to top design).<sup>🔎</sup>
 
 <table><tr valign="center"><td>‼️</td><td>
 
 <p align="center"><b>Neither skills parity nor full knowledge of each technology and methodology is assumed.</b></p>
 
-The bigger the project, the bigger the vertical&varr; and horizontal&harr; offsets of team members according to skills, talents, experience, and preferences, with or without roles exchange.
+The bigger the project, the bigger the vertical&varr; and horizontal&harr; offsets of team members according to skills, talents, experience, and preferences, with or without role exchange.
 
 <p align="center">( <b>&varr;</b> between coding and design; &harr; within the technologies stack)</p>
 
@@ -192,7 +191,7 @@ from computer science`"((
 + **memorizing** "big pictures" in enough detail (finer than general diagrams),
 + ability to **unify** and simplify logic (where it's not evident to others),
 + staying **over** (but not ignoring) known patterns, practices, and common inclinations,
-+ strength to **admit** poor decisions and dead-ends on time with energy to find better and redo the work,
++ strength to **admit** poor decisions and dead-ends on time with energy to redo the work for better,
 + humility to keep on searching existing snippets and features ahead of implementing the great own,
 + selecting the right **proxies** for communication on technologies,
 + skill to define **subtasks** and delegate them with minor tutelage and surveillance (and for heaven's sake _micromanagement_),
@@ -225,7 +224,7 @@ Neither _**guru**_, _**dev&nbsp;tsar**_ nor <b><i>C<samp>hief</samp> P<samp>rogr
 </td></tr></table>
 
 ## &nbsp;
-#### Finally, salt all this: major software projects don't raise P<samp>ANTHEONS</samp> but turn dusty flagstones of the local S<samp>TONEHENGE</samp>: cast requirements to known and tried solutions with a decent input of cutting-edge stuff, invention, and artistry.
+#### Finally, salt all this: major software projects don't raise P<samp>ANTHEONS</samp> but turn dusty flagstones of the next local S<samp>TONEHENGE</samp>: cast requirements to known and tried solutions with a decent input of cutting-edge stuff, invention, and artistry.
 
 <div dir=rtl><samp>"<b>.SMITH WILL SUFFICE</b>"</samp><br /><i><sup>🔨</sup>Agent Smith</i></div>
 
@@ -237,7 +236,7 @@ Neither _**guru**_, _**dev&nbsp;tsar**_ nor <b><i>C<samp>hief</samp> P<samp>rogr
 
 <h1 align="center">Epilogue</h1>
 
-🚧 As vision of abstraction diespersion
+🚧🚧🚧 As a vision of abstraction dispersion (gaps fill)
 
 <table><tr></tr><tr>
  <td>☝️</td><td>This essay doesn't split <i>architecture</i> and <i>design</i> (as everything over particular and imaginary applications/systems/constructions) while
