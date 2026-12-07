@@ -2,7 +2,7 @@
   <picture><img src="../../../_rsc/_img/photo/build/pour_concrete.jpg" alt="&nbsp; Pouring concrete" title="&nbsp;Image credit: jkcement.com&#013;&#010;(for illustration purposes only)" /></picture>
 </td><td>
 
-### Code is the <mark>cement</mark> of software. Its quality is hard for spectators to notice and isn't critical for booths.
+### Continuing the [building metaphor](../../../pencraft/README+/essays/README+/SW_architect-aTake.md), _`code`_ (from assembler to high-level statements) is the <mark>cement</mark> of software. Its quality is hard for spectators to notice and isn't critical for booths.
 
 ### Nevertheless, it ought to be of a superior grade for sky-scraping, heavy-duty, or complex constructions.
 
@@ -31,9 +31,9 @@ MERMAID MERMAID <ER<AID
 
 ## Isn't it just `clean code`?
 
-### Does quality clean code?
-
 Tentatively, yes. For example, bug-adverse boilerplate suggested here decreases clarity.
+
+###  Doesn't quality clean code?
 
 CAN BEAUTIFY, CAN SPOIL
 
