@@ -1,4 +1,4 @@
-# C<samp>ODE</samp>, D<samp>EV</samp>, and D<samp>OCU</samp> &nbsp;&#8646;&nbsp; M&thinsp;A&thinsp;N&thinsp;A&thinsp;G&thinsp;E&thinsp;M&thinsp;E&thinsp;N&thinsp;T <sup>&#8665; &Oscr;&Pscr;&Iscr;&Nscr;&Iscr;&Oscr;&Nscr;</sup>
+# 🔢 C<samp>ODE</samp>, 🧪T<samp>ESTS</samp>, and 📃D<samp>OCU</samp> &thinsp;&larr;&thinsp; M&thinsp;A&thinsp;N&thinsp;A&thinsp;G&thinsp;E&thinsp;M&thinsp;E&thinsp;N&thinsp;T <sup>&#8665; &Oscr;&Pscr;&Iscr;&Nscr;&Iscr;&Oscr;&Nscr;</sup>
 
 > ### The exponential (and chaotic) growth of software projects in the 2000s founded the "parallel" realm of their organization: requirements/issue tracking, code collecting/versioning, collaboration tools, deployment services, and project management.
 
