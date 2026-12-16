@@ -41,8 +41,8 @@ Emmanuel Straschnov, CEO of Bubble, [July 28, 2015](https://technical.ly/brookly
 
 ### «Everybody in the world is now a programmer...
 
-**... This is the miracle of AI. For the very first time, the technology divide has been <mark>completely</mark> closed.»**[^1]
-[^1]: November 2026 ...
+**... This is the miracle of AI. For the very first time, the technology divide has been <mark>completely</mark> closed.»**[^Nov2026]
+[^Nov2026]: November 2026 (if you follow the news ...)
 </td>
         </tr><tr></tr><tr>
 <td>
@@ -51,9 +51,9 @@ Emmanuel Straschnov, CEO of Bubble, [July 28, 2015](https://technical.ly/brookly
 
 <picture><img alt="&nbsp; Dario Amadei, World Economic Forum, 2026" title="Dario Amadei, CEO Antjropic,&#010;World Economic Forum,&#010;Davos, January 2026" src="../../../../_rsc/_img/snap/events/2026.01_WEF-Davos_DAmadei.jpg" /></picture>
 
-### "We might be 6 to 12 months away from when the model is doing most, <mark>maybe all</mark> of what SWEs do end-to-end."[^2]
+### "We might be 6 to 12 months away from when the model is doing most, <mark>maybe all</mark> of what SWEs do end-to-end."[^maybe]
 
-[^2]: Sometimes one _may_ may be not enough.
+[^maybe]: Sometimes one _may_ may be not enough.
 
 </td>
 <td>

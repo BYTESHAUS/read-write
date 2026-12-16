@@ -95,11 +95,13 @@ Besides symbols, the best HTML pals of markdown writers are
 + `<table>` - needs explanation?
 + `<sub>`, `<sup>`, and `..[v]align=..`.
 
-### Fancy (mnemonic) footnotes
+### Footnotes: Built-in and fancy
 
-Numbered footnotes are academic and convenient, and, with maintenance overhead, you can use [the <samp>:octocat:</samp>supported](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/).
++ Numbered footnotes are academic and convenient, and you can use [the <samp>:octocat:</samp>supported](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) with little maintenance overhead[^🙋].
 
-But a digit itself won't tell much about its subject (and you may not want to jump forth and back between clauses). Mnemonic superscript references are eye-catching<sup>🙋</sup>.\
+[^🙋]: You aren't tied to numbers, since autonumbering sorts anything in square brackets by order of appearance.
+
++ But a digit itself won't tell much about its subject (and you may not want to jump forth and back between clauses). Mnemonic superscript references are eye-catching<sup>🙋</sup>.\
 &nbsp; &nbsp; <sup>🙋</sup> <samp>You can invent your footnotes vocabulary, as I use _raising hand_ to voice presonal opinion.</samp>
 
 ### Links suffixes
