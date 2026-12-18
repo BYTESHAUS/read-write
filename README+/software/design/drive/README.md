@@ -81,9 +81,11 @@ Many other systems are projections of rudimentary software possibilities before 
 1) Test Driven **Development** and Test Driven **Design** are branching approaches.
 2) Tests qualify better not as drives but as tools for Driven Development and Design.
 
-<h3 align="center"><ins>&thinsp;B&thinsp;O&thinsp;T&thinsp;T&thinsp;O&thinsp;M &nbsp; L&thinsp;I&thinsp;N&thinsp;E&thinsp;</ins></h3>
+<h3 align="center"><ins>&thinsp;B&thinsp;O&thinsp;T&thinsp;T&thinsp;O&thinsp;M &nbsp; L&thinsp;I&thinsp;N&thinsp;E&thinsp;S&thinsp;</ins></h3>
 
 **Particular development must be ingeniously multi-driven with one selected main wheel &thinsp;&ndash;&thinsp; DDD in most cases.**
+
+With drive thinking you GET RID OF AD-HOC SOLUTIONS in the FAVOUR OF ...
 
 And there must be Ariadne's thread &thinsp;&ndash;&thinsp; explanation drive: how you and your code will explain the design to another developer.
 
@@ -93,7 +95,7 @@ And there must be Ariadne's thread &thinsp;&ndash;&thinsp; explanation drive: ho
 
 ## Safety first (from the end)
 
-Unless there're regulations (like cleaning the data) remains 
+Unless there're regulations (like cleaning the data) remaining 
 
 🚧 TO CONTINUE ...
 
