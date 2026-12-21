@@ -53,7 +53,7 @@ Emmanuel Straschnov, CEO of Bubble, [July 28, 2015](https://technical.ly/brookly
 
 ### "We might be 6 to 12 months away from when the model is doing most, <mark>maybe all</mark> of what SWEs do end-to-end."[^maybe]
 
-[^maybe]: Sometimes one _may_ may be not enough.
+[^maybe]: Sometimes one _may_ may be not enough. Even for Dario, claiming that the 2025th prediction of 90% AI was "absolutely true".
 
 </td>
 <td>
