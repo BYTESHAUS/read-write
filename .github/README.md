@@ -1,29 +1,30 @@
 <table><tr valign="center">
     <td colspan="2" align="right">
       <picture><img src="../README+/_rsc/_img/memes/HausIT/learn-is-swim_rounded.png" alt="&nbsp;If to learn is to swim against the current ..." /></picture>
-    </td><td>🔹<a href="../README+/software/design/"><b>D&thinsp;e&thinsp;s&thinsp;i&thinsp;g&thinsp;n</b></a>&thinsp;<sup>∑</sup>&nbsp <i>feat.</i>
+    </td><td>
+     &nbsp; <a href="../README+/software/design/"><b>D&thinsp;e&thinsp;s&thinsp;i&thinsp;g&thinsp;n</b></a>&thinsp;<sup>∑</sup>&nbsp <i>feat.</i>
           <br />
      <!-- -->
-     <!--                               NAMES (Code org), DRIVES, SAMPLES          --!>
+     <!--                               NAMEs (Code org), DRIVEs, SAMPLEs          --!>
      <!-- -->
      &nbsp; &nbsp; &nbsp; <a href="../README+/software/design/code-layout/README.md">Names</a>&thinsp;⚙️&thinsp;
     <a href="../README+/software/design/drive//README.md">Drives</a>&thinsp;➰&thinsp;<a href="../README+/software/design/samples/README.md">Samples</a><br/>
      <!-- -->
-     <!--                               QA and TESTS          --!>
+     <!--                               QA and TESTs          --!>
      <!-- -->
-🔹<a href="../README+/software/QA/README.md"><b>Q&thinsp;A</b></a>&thinsp;&nbsp;⊃&thinsp;⊂&nbsp;<a href="../README+/software/tests/README.md"><b>T&thinsp;e&thinsp;s&thinsp;t&thinsp;s</b></a>&nbsp; &nbsp;<i>feat.</i>
+     &nbsp; <a href="../README+/software/QA/README.md"><b>Q&thinsp;A</b></a>&thinsp;&nbsp;⊃&thinsp;⊂&nbsp;<a href="../README+/software/tests/README.md"><b>T&thinsp;e&thinsp;s&thinsp;t&thinsp;s</b></a>&nbsp; &nbsp;<i>feat.</i>
      <br />
     &nbsp; &nbsp; &nbsp; <a href="../README+/software/QA/README+/code-quality.md">Code quality</a>&nbsp; &nbsp;🧪&thinsp;<a href="../README+/software/tests/asQA/README+/tests-damp_vs_dry.md">D<samp>AMP</samp>⚔️D<samp>RY</samp></a>
      <!-- -->
      <!--                               DOCU and ORG          --!>
      <!-- -->
-     <h4>🔹<a href="../README+/software/docu/README.md"><b><ins>D&thinsp;o&thinsp;c&thinsp;u</ins></b></a> ➿ <a href="../README+/software/mngmnt/README.md"><b><ins>O&thinsp;r&thinsp;g&thinsp;a&thinsp;n&thinsp;i&thinsp;z&thinsp;a&thinsp;t&thinsp;i&thinsp;o&thinsp;n</ins></b></a></h4>
+     <h4>&nbsp;<a href="../README+/software/docu/README.md"><b><ins>D&thinsp;o&thinsp;c&thinsp;u</ins></b></a> ➿ <a href="../README+/software/mngmnt/README.md"><b><ins>O&thinsp;r&thinsp;g&thinsp;a&thinsp;n&thinsp;i&thinsp;z&thinsp;a&thinsp;t&thinsp;i&thinsp;o&thinsp;n</ins></b></a></h4>
     <!-- -->
      <!--                              P E N C R A F T          --!>
      <!-- -->
-     🔹<a href="../README+/pencraft/README.md"><b>&Pscr;&thinsp;e&thinsp;n&thinsp;c&thinsp;r&thinsp;a&thinsp;f&thinsp;t</b></a>&nbsp;<sup>∏</sup>&nbsp; &nbsp; &nbsp; &nbsp;
-        <mark><a href="../README+/software/docu/README+/markdown-on-Git.md">Markdown</a></mark>&thinsp;<sub>:octocat:</sub><br/>
-      &nbsp; 🥱<a href="../README+/pencraft/README+/essays/README.md">&thinsp;<b><samp>ESSAYS</samp></b>&thinsp;</a>&nbsp;🪝<a href="../README+/pencraft/README+/memes/README.md">Memes</a>&nbsp; 🥨<a href="../README+/pencraft/README+/quotes/README.md">Quotes</a>
+     <a href="../README+/pencraft/README.md"><b>&Pscr;&thinsp;e&thinsp;n&thinsp;c&thinsp;r&thinsp;a&thinsp;f&thinsp;t</b></a>&nbsp;<sup>∏</sup>&nbsp; &nbsp; &nbsp; &nbsp;
+        <mark><a href="../README+/software/docu/README+/markdown-on-Git.md">Markdown</a></mark>&thinsp;<sup>:octocat:</sup><br/>
+      &nbsp; <sub>🥱</sub><a href="../README+/pencraft/README+/essays/README.md">&thinsp;<b><samp>ESSAYS</samp></b>&thinsp;</a>&nbsp;<sub>🪝</sub><a href="../README+/pencraft/README+/memes/README.md">Memes</a>&nbsp; <sub>🥨</sub><a href="../README+/pencraft/README+/quotes/README.md">Quotes</a>
      </td>
                                                                                         <!--          A R C  D E C O   S I D E B A R    --!>
     <td align="center"><a href="../README+/software/ArcDeco/README.md"><picture><img alt="&nbsp;I&thinsp;T" height="225em" src="../README+/_rsc/_img/logo/software/ArtDeco-blue-40x300.png" title="&nbsp;... is Arc Deco:&#013;&#010;
