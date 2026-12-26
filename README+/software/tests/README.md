@@ -3,23 +3,24 @@
 <table><tr valign="center"><td><picture><img alt="&nbsp;LOGO" src="../../_rsc/_img/logo/progtests/vert/bw_ink-350px-rounded.png" /></picture>
 </td><td>
   
-### Programmatic tests as an idea<sup><sub>💡</sub></sup> came into view with the first digital procedures and took disciplinary shape as high-level languages unfolded.
-  
-+ They became a unique part of the software: optional but integral.
-+ They don't contribute to product contents but are as essential as the foundation code.
-+ They are versatile, as they can be applied to any extent, direction, hierarchy level of entities, and for differing purposes.
-+ They can follow any practices and methodologies, even &thinsp;&ndash;&thinsp; no tests at all<sup>💫</sup>.
+### _Programmatic_ (or _programmed_) tests came into sight as an idea<sup><sub>💡</sub></sup> with the first digital procedures and took disciplinary shape as high-level languages unfolded.
+
++ They became a unique part of the software: optional **but** integral.
++ They don't contribute to product content **but** are as essential as the foundation code.
++ They are versatile, as they can be applied to **any** extent, direction, or hierarchy level of entities, and for differing purposes.
++ They can follow any practices and methodologies, even&thinsp;**...**&thinsp;no tests at all<sup>💫</sup>.
 
 </td><td>
   <picture><img alt="&nbsp;Plenty of test frameworks" src="../../_rsc/_img/illus/tests/test_fw-emblems(blur).jpg" /></picture>
 </td></tr></table>
 <div align="right"><sup>💡</sup>&thinsp;<samp>The <b>idea</b> of writing procedures with the single objective of examining another code.</samp></div>
-<div align="right"><sup>💫</sup>&thinsp;<samp>Some algorithms or particular artifacts can be hardly testable or be fruitless. Or only personal evaluation.</samp></div>
+<div align="right"><sup>💫</sup>&thinsp;<samp>Particular algorithms or artifacts can be hardly testable. Or tests can be fruitless (e.g., when only personal evaluation counts).</samp></div>
+<br />
 
 > [!IMPORTANT]  
-> **_Prog tests_ aren't the synonym of the <i>automated</i>❗ And vice versa.** (Albeit the overlap is vast.)
+> **_Prog_ tests aren't the synonym of the <i>automated</i>❗ And vice versa.**, albeit the vast overlap.
 > 
-> Test-driven design doesn't require automation as well as debugging routines. Automated tests may imply hardware and even mechanical tools, or may schedule/guide manual user actions and collect reports. And so on.
+> Test-driven design doesn't continue with automation and debugging routines. Meanwhile automated tests may imply hardware and even mechanical tools, or may schedule/guide manual user actions, collect reports, and so on.
 
 ### Getting started with testing is a no-brainer:
 
@@ -28,9 +29,9 @@
 + The start requires **minimal** expertise &thinsp;&ndash;&thinsp;  basics of a programming language.
 + Popular and mostly free **frameworks** and auxiliaries unleash the writing and provide templates, test doubles, and modules/devices simulation.
 + Tests can be written in the same or another programming language than their subjects.
-+ Popular frameworks are simple to extend. Those custom from scratch aren't verboten either.
++ Popular frameworks are simple to extend. Those custom from scratch aren't forbidden either.
 
-<h3 align="center">We've uncorked an immense domain, and its further discussions can't avoid this <mark>principal</mark> branching:</h3>
+<h3 align="center">Here an immense domain gets uncorked, and its further discussions can't avoid the next <mark>principal</mark> branching:</h3>
 
 <table align="center"><tr><td>
   <div align="center"><b>TESTS<br><mark>&thinsp;f&thinsp;o&thinsp;r&thinsp;</mark></b>
