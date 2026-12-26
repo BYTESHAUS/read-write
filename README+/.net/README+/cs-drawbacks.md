@@ -2,9 +2,9 @@
 
 > <h3 align="center"><code>C#</code> isn't an artwork to be perfect.<br />Despite great ideas, contributions, and parts,<br />noticeable downsides begin with:</h3>
 
-<div align="center">💈<b>single inheritance</b>,</div>
-<div align="center">🥌&thinsp;<b>rigid interfaces</b> (e.g., no ad-hoc definition),</div>
-<div align="center">🪢&thinsp;<b>bounded <code>generics</code></b> and <b>their <i>constraints</i></b></div>,
+<div align="center"><mark>⛓️</mark> <b>single (class) inheritance</b>,</div>
+<div align="center"><mark>🥌</mark> <b>rigid interfaces</b> (e.g., no ad-hoc definition),</div>
+<div align="center"><mark>🪢</mark> <b>bounded <code>generics</code></b> and <b>their <i>constraints</i></b></div>,
 
 > <div align="center">...&thinsp;<b>and continue with</b>&thinsp;...</div>
 
@@ -143,29 +143,29 @@ LACK OF HIGHER-LEVEL REGEX (beaten keyboard meme)
 `DateTime` and refined `DateOnly` (non-casting from the first) are error-prone for input, awkward, and limited. 
 Ironically, you may specify a date close to the year 9999 (when only regular astronomical events can be predicted that precisely) but not a recorded one before [Common&nbsp;Era](https://en.wikipedia.org/wiki/Common_Era)<sup><b>w</b></sup>.
 
-Ambiguous order and `int` input of year/month/day allows nonsense values, which only the running code may or may not detect (_viz_. a bad bug).<sup>🐛</sup>.
+Ambiguous order and `int` input of year/month/day allow nonsense values, which only the running code may or may not detect (_viz_. a bad bug).<sup>🐛</sup>.
 
 &nbsp; &nbsp; <sup>🐛</sup> <samp>Test initalization and `.Tostring()` with `new DateOnly(2023, 02, 29)`, `new DateOnly(31, 12, 1975)`, `var May = 5; new DateOnly(2007, 1, May)`, `new DateTime(0, 0, 0)`</samp>
 
 Continued in [C# lacks - Dates](parts/cs-lacks-parts.md#Dates).
 
-## Inborn naming
+## Inhereted&thinsp;/&thinsp;Inborn naming
 
 ### Interfaces
 
-> The term *Interface* itself is too broad and common (and not only in `C#`). In fact, they are _contract_ specifications.
+> The term *Interface* itself is too broad and common (and not only in `C#`). In fact, they are _contract_ specifications or _obligations_.
 
 The **`I...`**_ prefix is not that essential for distinguishing interfaces (especially with the cawling merge of abstract classes and interfaces). _**I**_ may significantly harm the wording.
 
-### "One-liners"
+### Miscellany: "One-liners"
 
 - LINQ [`Reverse()`](https://learn.microsoft.com/de-de/dotnet/api/system.linq.enumerable.reverse) is actually *flip*.
 - Type modifiers _in_/_out_ for contra-/covariance collide with the same name parameter modifiers (_more_/_less_ can be better)
 
 <h2 align="center">Bottom line</h2>
 
-The list is far from being complete and barely solvable, but maybe one day (more correctly to say a year) another team[^1] will strike a higher note &thinsp;&ndash;&thinsp; _**D**_-flat or even&nbsp;`D#`.
+The list is far from being complete and barely solvable, but maybe one day (year would be more correct) another team[^Dsharp] will strike a higher note &thinsp;&ndash;&thinsp; _**D**_-flat or even&nbsp;**`D#`**.
 
-[^1]: This team had chosen version increments. 
+[^Dsharp]: This team had chosen version increments. 
 
 <div align="center">🔚 ... 🌘 2023-2026.., to be continued ...</div>
