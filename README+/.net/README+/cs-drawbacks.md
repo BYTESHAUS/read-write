@@ -1,20 +1,19 @@
-# `C#` Drawbacks <sup>&#11011;_“Minority report”_</sup>
+# [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#) &larr; Drawbacks <sup>&#11011;_“Minority report”_</sup>
 
-> ### [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#) isn't an artwork to be perfect. Despite great ideas, contributions, and the best parts, there are noticeable downsides&thinsp;...
+> <h3 align="center"><code>C#</code> isn't an artwork to be perfect.<br />Despite great ideas, contributions, and parts,<br />noticeable downsides begin with:</h3>
 
-To begin with ...
-- **single inheritance**,
-- **rigid interfaces** (e.g., no ad-hoc definition),
-- **bounded _generics_** and **their _constraints_**,
+<div align="center">💈<b>single inheritance</b>,</div>
+<div align="center">🥌&thinsp;<b>rigid interfaces</b> (e.g., no ad-hoc definition),</div>
+<div align="center">🪢&thinsp;<b>bounded <code>generics</code></b> and <b>their <i>constraints</i></b></div>,
 
-... and continue with ... 
+> <div align="center">...&thinsp;<b>and continue with</b>&thinsp;...</div>
 
 <h2 align="center">Syntax</h2>
 
 ### 🔎Readability and naturality
 
 - Rudimentary **`;`** ending a line brings nothing but visual noise.<sup><mark>&thinsp;&thinsp;🔊</mark></sup>
-- Constructor names imply extra refactoring on class/struct renaming  &ndash; better if it were "anonymous" `ctor()` or `this()`.\
+- Constructor names imply extra refactoring on class/struct renaming &thinsp;&ndash;&thinsp; better if it were "anonymous" `ctor()` or `this()`.\
 As the `base()` call in the same constructors is.
 
 ### 🗜️Volume
@@ -39,8 +38,6 @@ _______________
 &nbsp; &nbsp; &nbsp; <sup>⭕</sup> <samp>These native features can't be changed.</samp>\
 &nbsp; &nbsp; &nbsp; <sup>🙋</sup> <samp>Though you can avoid them, hopefully the .NET team doesn't plan to make a Perl out of their language.</samp>\
 &nbsp; &nbsp; &nbsp; <sup>❓</sup> <samp>Isn't `null` a value too<b>?</b> (compare to the _undefined_ notion)</samp>
-
-### Fishy ways
 
 - Some shortcuts obscure the original goodies for insignificant reductions.
 
