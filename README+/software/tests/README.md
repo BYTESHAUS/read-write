@@ -18,9 +18,9 @@
 <br />
 
 > [!IMPORTANT]  
-> **_Prog_ tests aren't the synonym of the <i>automated</i>❗ And vice versa.**, albeit the vast overlap.
+> **_Prog_ tests aren't the synonym of the <i>automated</i>❗ And vice versa**, albeit the vast overlap.
 > 
-> Test-driven design doesn't continue with automation and debugging routines. Meanwhile automated tests may imply hardware and even mechanical tools, or may schedule/guide manual user actions, collect reports, and so on.
+> Test-driven procedures don't necessarily continue with automation and debugging routines. Meanwhile, automated tests may imply hardware and even mechanical tools, or may schedule/guide manual user actions, collect reports, and so on.
 
 ### Getting started with testing is a no-brainer:
 
