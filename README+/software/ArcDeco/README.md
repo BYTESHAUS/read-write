@@ -43,11 +43,9 @@
 <picture><img align="center" alt="&nbsp; &nbsp;ArcDeco view at casual stand-alone projects" src="../../_rsc/_img/ArcDeco/C-D-D-A_midiPrj.jpg" /></picture><br />
 <h3>↗️ .&thinsp;.&thinsp;.  <ins>&thinsp; theorization around which will be fetched out of thin air</ins>  .&thinsp;.&thinsp;.<br ></h3>
 
-<h3>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .&thinsp;.&thinsp;. thanks for your attention, <s>bye</s> .&thinsp;.&thinsp;.</h3>
+<h3>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .&thinsp;.&thinsp;. thanks for your attention, <s>bye</s> but&nbsp;.&thinsp;.&thinsp;.</h3>
 
-<h2 align="center">.&thinsp;.&thinsp;. but .&thinsp;.&thinsp;.</h2>
-
-### Axes of e<mark>X</mark>pansion and complexit<mark>Y</mark> can tear this patchwork:<sup>🙋</sup>
+### axes of e<mark>X</mark>pansion and complexit<mark>Y</mark> can tear this patchwork:<sup>🙋</sup>
 
 <table><tr></tr><tr align="center"><td colspan="2">
    
@@ -63,7 +61,7 @@
 #### That is, the chaos inherent to any programming will spiral out of control.
 
 ___________\
-&nbsp; &nbsp;<sup>🙋</sup> <samp>This was said not about megastructures and prize-winning brainteasers (like OS, DBMS, IDE, or 3D engines) but challenges beyond the ordinary: 
+&nbsp; &nbsp;<sup>🙋</sup> <samp>This was said not about megastructures and prize-winning brainteasers (like OS, DBMS, IDE, or 3D&nbsp;engines) but about challenges beyond the ordinary: 
 new LOB foundation, unfamiliar domains (such as CAD or interpreters), or remakes (original graph base, making async from legacy, and dividing modules).</samp>
 
 </td></tr></table>
