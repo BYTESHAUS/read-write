@@ -23,11 +23,11 @@
 
 #### ... which, culturally speaking, may enrich, mix, tint, blur, or shade (if not wash off) the four paints.</samp>
 
-### <mark>Initiative</mark> and <mark>funding</mark> prop the picture. 
+### + <mark>Initiative</mark> and <mark>funding</mark> prop the picture. 
 
-### <mark>Concepts</mark>&thinsp;/&thinsp;<mark>math</mark>&thinsp;/&thinsp;<mark>logic</mark>, and <mark>domain expertise</mark> prime the canvas.
+### + <mark>Concepts</mark>&thinsp;/&thinsp;<mark>math</mark>&thinsp;/&thinsp;<mark>logic</mark>, and <mark>domain expertise</mark> prime the canvas.
 
-### Artistic skills with <mark>creativity</mark> animate it.
+### + Artistic skills with <mark>creativity</mark> animate it.
 
 </td></tr></table>
 
@@ -45,7 +45,7 @@
 
 <h3>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .&thinsp;.&thinsp;. thanks for your attention, <s>bye</s> but&nbsp;.&thinsp;.&thinsp;.</h3>
 
-### axes of e<mark>X</mark>pansion and complexit<mark>Y</mark> can tear this patchwork:<sup>🙋</sup>
+### axes<sup>🪓</sup> of e<mark>X</mark>pansion and complexit<mark>Y</mark> can tear this patchwork:<sup>🙋</sup>
 
 <table><tr></tr><tr align="center"><td colspan="2">
    
@@ -65,6 +65,8 @@ ___________\
 new LOB foundation, unfamiliar domains (such as CAD or interpreters), or remakes (original graph base, making async from legacy, and dividing modules).</samp>
 
 </td></tr></table>
+
+<samp><sup>🪓</sup> no pun was intended but occurred.</samp>
 
 ### Such menaces must encourage us to articulate the metaphysics of software. 
 
