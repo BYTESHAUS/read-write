@@ -1,16 +1,16 @@
 <h1 align="center">Punched Cards &nbsp; &#10002; &Oscr;&nscr;&cscr;&escr; &uscr;&pscr;&oscr;&nscr; &ascr; &tscr;&iscr;&mscr;&escr;</h1>
 
-# Intramural experience (short and vintage)
+# Intramural experience <sup>(short and vintage)</sup>
 
 <p align="right"><b>Guaranteed to be authentic</b> &thinsp;&ndash;&thinsp; neither generated slop nor paraphrase of <a href="https://en.wikipedia.org/wiki/Computer_programming_in_the_punched_card_era">wiki articles</a><sup><b>w</b></sup></p>
+
+The punching technology and its carton carrier still survived as coursework at my university long after they were discontinued outside. I caught the last year of this legacy (the remaining supply of cards became extinct).
 
 <table><tr valign="top"><td><picture><img width="333px" alt="&nbsp;Ancient Egypt bas-relief" src="../../../../../_rsc/_img/af/ancient_egypt-bas-relief.jpg" /></picture><br />
       <a href="../../../../../_rsc/_img/photo/hist/1966.punch_cards-stack.jpg">
             <img width="333px" src="../../../../../_rsc/_img/af/punchcard_vert.jpg" alt="&nbsp;Image not found" title="&nbsp;Punchcard in 1966"/></a><br />
       <picture><img width="333px" alt="&nbsp;Please do not bend" src="../../../../../_rsc/_img/signs/do_not_bend-vert_h200px.jpg" /></picture>
-                  </td><td>
-                        
-The punching technology and its carton carrier still survived as coursework at my university long after they were declined outside. I caught the last year of this legacy (the remaining supply of cards became extinct).
+</td><td>
 
 ## The Task
 
@@ -19,7 +19,7 @@ It was an exercise in PL/I&thinsp;<sup>🔢</sup> &mdash;&thinsp; output a curve
 (Believe it or not, there was no electronic display in this story.)
 
 &nbsp; <sup>🔢</sup>&nbsp;<samp>IBM's procedural <a href="https://en.wikipedia.org/wiki/PL/I">Programming Language One</a></samp><sup><b>w</b></sup><br />
-&nbsp; &nbsp;(<code><b>PL/1</b></code>, <code><b>DB2</b></code>, <code><b>OS/2</b></code>, <code><b>Type-III</b></code>, <code><b>BS12</b></code>, <code>IBM 001</code>..<code>9900</code> &thinsp;... this Blue Giant was the lord of naming creativity.)</samp>
+<samp> &nbsp; <code><b>PL/1</b></code>, <code><b>DB2</b></code>, <code><b>OS/2</b></code>, <code><b>Type-III</b></code>, <code><b>BS12</b></code>, <code><b>IBM 001</b></code>..<code><b>9900></b></code>,...&thinsp;Blue Giant was the lord of naming creativity.</samp>
 <br />
 &nbsp; <sup>🎦</sup> <samp>Curious fact: traces of PL/1 appear in the epic <a href="https://www.wired.com/story/2001-a-space-odyssey-predicted-the-future50-years-ago">2001: A Space Odyssey</a>.</samp>
 
