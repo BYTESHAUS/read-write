@@ -1,4 +1,4 @@
-# `C#`&thinsp;&larr;&thinsp; <samp>Nice to have</samp> &thinsp;&rarr;&thinsp; &Pscr;arts and &Fscr;rameworks
+# `C#`&thinsp;&larr;&thinsp; Nice to have &thinsp;&rarr;&thinsp; &Pscr;arts and &Fscr;rameworks
 
 > ### Along with [nice-to-have syntax/features](../cs-lacks.md) there are some bigger blocks of _ideational_ <sub>[![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)</sub>.
 
@@ -6,7 +6,7 @@
 
 Tests for drive or coverage are optional but a natural part of development. The three most popular frameworks for .NET (NUnit, xUnit, MSTest) have pros and cons, but none is state-of-the-art.
 
-Besides weak points (like bulky names), there are lacks:
+Besides weak points (like bulky names), there are shortcomings:
 
 - no support for **dynamic** attributes and test data,
 - no way to auto-test code that **must not compile** (e.g., to exclude the wrong branches of building calls) ➡️ [semantic posers](https://github.com/Kyriosity/use-dev/blob/main/README+/tests/README+/prog_tests-posers.md),
@@ -24,7 +24,7 @@ Native [`Math`](https://docs.microsoft.com/en-us/dotnet/api/system.math)<sup>�
 + approximate popular irrational values like π (Pi) to the requested length,
 + generate and check numbers in [sequences](http://oeis.org/wiki/Welcome)<sup>🔗</sup> (`bool Prime.Has(ulong num)`), detect sequences,
 + introduce complex numbers,
-+ parallelize, async heavy algorithms with progress report and cancellation option
++ parallelize async-heavy algorithms with progress reporting and a cancellation option
 
 ## 🗓️&thinsp;Dates
 
@@ -35,7 +35,7 @@ Built-in calendars render limited expansion.
 
 ## ⚖️&thinsp;Measurement systems
 
-Definition of natural values (geometry, masses, temperature, electricity, movement _u.a._) and their conversions between systems of measurements (metric, US customary, UK imperial _u.a._) are more than essential tools (e.g., Celsius-Fahrenheit-Kelvin).
+Definitions of natural values (geometry, masses, temperature, electricity, movement _u.a._) and their conversions between systems of measurement (metric, US customary, UK imperial _u.a._) are more than essential tools (e.g., Celsius-Fahrenheit-Kelvin).
 
 [C# Multifaceted-Value](https://github.com/Kyriosity/use-dev/tree/6ab68c7af589d37715c171e61dc51d0b5a208c73/README+/projects/U-Val)<sup>➡️</sup> proposes an approach.
 
@@ -70,18 +70,18 @@ interface IPluralForms {
 </details>
 
 However,
-- This reinvents the wheel,
-- There are other forms of grammatical numbers besides plurals,
-- Numbering is only a part of grammatical agreements in every single tongue,
-- Linguistics requires competence in more than a pair of language families.
+- This reinvents the wheel.
+- Numbering is only a part of grammatical agreements in every single tongue.
+- Linguistics requires competence symbioses in more than a pair of language families.
 
 And what if .NET foundation classes could:
 - neatly formulate declensions, conjugations, and other formations,
 - define constants for unfamiliar forms of loanwords (Greek and Latin _u.a._),
 - revise habitual [`CultureInfo`](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo)<sup>🪟</sup> (classify tongue families and default agreements)
 
-And, not least, add syntax sugar like
+> #### And a doctrine correlating with other parts must precede all these.
 
+Not least, add syntax sugar like this:
 <details>
 <summary><ins>&nbsp;<b>Proposal for grammar interpolation</b>&nbsp;</ins></summary>
 &nbsp;
@@ -96,7 +96,7 @@ And, not least, add syntax sugar like
 
 ### Classification and attributes
 
-The custom _use-dev_  ➡️ [⭐ISie⭐](https://github.com/Kyriosity/use-dev/blob/main/README+/parts/_ext/ISie/README.md) demanded me to make fast [AbcLingua](https://github.com/Kyriosity/use-dev/blob/main/src/TuttiFrutti/AbcLingua) folders. But I'd rather find such a structure in **`C#`** or "official" frameworks.
+The custom _use-dev_ ➡️ [⭐ISie⭐](https://github.com/Kyriosity/use-dev/blob/main/README+/parts/_ext/ISie/README.md) demanded me to make fast [AbcLingua](https://github.com/Kyriosity/use-dev/blob/main/src/TuttiFrutti/AbcLingua) folders. But I'd rather find such a structure in **`C#`** or "official" frameworks.
 
 ___________\
 🔚 🌔 .. 2021-2026..
