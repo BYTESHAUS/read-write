@@ -25,7 +25,7 @@
 
 If enthusiasts with magnifying glasses could logically group swarms of wretched boulders in far space and paltry insects, it wouldn't be such a burden for unique by-nature software entities.
 
-The challenge is to lay out accurately. Our imagination tries to mnemonically align doubtful and even bizarre names to the right meanings and aliases, but takes on trust their structure.
+The challenge is to lay out accurately. Our imagination tries to mnemonically align doubtful and even bizarre names to the right meanings and aliases, but takes their structure on trust.
 
 ___________\
 As a negative experience, GitHub is full of shallow folders and huge lists, even for corporate projects. Namespaces of frameworks and languages may look like a verbal dump.
@@ -36,9 +36,7 @@ The only limitation of categorization is the strict tree graph. Tags may rationa
 
 ## How to name &thinsp;.&thinsp;.&thinsp;.
 
-
-<table><tr></tr><tr><td>AS USUAL</td><td /><td align="center"><b><samp>AS CRUCIAL ...</samp></b></td></tr><tr>
-<td>
+<table><tr></tr><tr><td><b><samp>AS USUAL&thinsp;...</samp></b></td><td /><td align="center"><b><samp>AS CRUCIAL&thinsp;...</samp></b></td></tr><tr  valign="top"><td>
 
 ### The prevalent naming is a derivative of the development, which
 
@@ -49,15 +47,8 @@ The only limitation of categorization is the strict tree graph. Tags may rationa
 ❌ interferes with existing domain and programming naming,\
 ❌ contains jargon and slang, or terms, dubious in other tongues or cultures. 
   
-</td>
-<td width="25%"><a href="https://orlybooks.com/books/variable-naming"><img alt="&nbsp;O RLY? Variable name. The hardest part of coding" src="../../../_rsc/_img/snap/media/books/ORly.Book-CodeNaming.jpg" /></a></td>
-  <td>
-
-
-  
-</td></tr></table>
-
-
+</td><td width="25%">
+<a href="https://orlybooks.com/books/variable-naming"><img alt="&nbsp;O RLY? Variable name. The hardest part of coding" src="../../../_rsc/_img/snap/media/books/ORly.Book-CodeNaming.jpg" /></a></td><td>
 
 The naming of libraries, packages (assemblies), folders, classes, methods/functions, and even non-public _vars_ must be a **№1** challenge and involve the whole team<sup>:family:</sup> in discussions. 
 
@@ -71,9 +62,11 @@ The inevitable and heavy expenses will pay off with the formation of ***lingua f
 + comfy **navigation** in the source code (beginning from <kbd>CTRL+F</kbd>).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>:family:</sup><sub> The team means not only developers and managers but customers, testers, and end users.</sub>\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>📒</sup><sub> reqs/specs, DoU, meeting protocols, and primers - hard to follow but easy to misunderstand or forget</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>📒</sup><sub> reqs/specs, DoU, meeting protocols, and primers &ndash; hard to follow but easy to misunderstand or forget</sub>
 
 It's an ingredient of successful [domain-driven design](../drive/README.md#Domain-drive) (and vice versa).
+  
+</td></tr></table>
 
 ## What's next
 
