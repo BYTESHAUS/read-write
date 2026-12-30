@@ -30,12 +30,12 @@ ___________\
             title="&nbsp;Visual Studio&#8482; Dependency diagram&#013;&#010;Image credit: Microsoft&#174;" /></picture>
 </td><td>
 
-🏝️ The architecture of both demands **creativity** and grants **leeway** with a vast playland for phantasy and missteps. 
+🏝️ The architecture of both demands **creativity** and grants **leeway** with a vast playland for fantasy and missteps. 
 However, the goal is to define operating wholes quickly rather than ripen aesthetic values.
 
-✏️ Endeavors in both often begin from sketching on white paper or chalkboards.
+✏️ Endeavors in both often begin with sketching on white paper or chalkboards.
 
-🎨 Both enjoy the availability and ease of many tools, methodologies, and designing environments.
+🎨 Both enjoy the availability and ease of many tools, methodologies, and design environments.
 
 🔋 Both must accumulate mainstream and alternative practices and reveal patterns.
 
@@ -65,13 +65,13 @@ However, the goal is to define operating wholes quickly rather than ripen aesthe
   <i>Walhalla</i> on the river Danube, Bavaria (built 1820-1842) is an exemplary neoclassicism.
 </td><td>
  Buildings are <b>immobile</b>, conservative, and traditional &ndash; software is <b>ephemeral</b>, fluid, and doesn't know nostalgia (like neoclassicism).</p>
- <p>Constructions are embossed with materials (and their costs), locations &ndash; software abstracts from pure boolean logic (lacking relay, transistor, or warm lamp vibes). However, software buildings propagate the "philosophy" of a selected stack (languages/frameworks/libraries, storage, servers, communication protocols, ...).
+ <p>Constructions are embossed with materials (and their costs), locations &ndash; software abstracts from pure Boolean logic (lacking relay, transistor, or warm lamp vibes). However, software buildings propagate the "philosophy" of a selected stack (languages/frameworks/libraries, storage, servers, communication protocols, ...).
  
- The software can't rust or erode, but it becomes obsolete in a few years. Decades (bare minimum for wood cabins) set lifecycle records in residual mainframe software - unlikely to recur (till interstellar flights).
+ Software can't rust or erode, but it becomes obsolete in a few years. Decades (bare minimum for wood cabins) set lifecycle records in residual mainframe software &ndash; unlikely to recur (till interstellar flights).
 
-Software development gives freedom of life-sized _trial and **error**_ unthinkable in another production. Builders may only envy sustainability and seamless upgrades/swaps of hardware, basements, and communications (libraries/services). 
+Software development gives freedom of life-sized _trial and **fizzle**_ unthinkable in another production. Builders may only envy sustainability and seamless upgrades/swaps of hardware, basements, and communications (libraries/services). 
 
-Contrariwise, months of upfront planning and prototyping are adverse to software, which paces in releases and favors [Minimum Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product)<sup><b>w</b></sup> ASAP.
+Conversely, months of upfront planning and prototyping are adverse to software, which paces in releases and favors [Minimum Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product)<sup><b>w</b></sup> ASAP.
  
 </td></tr></table>
 
