@@ -184,7 +184,7 @@ from computer science`"((
 
 </details>
 
-↖️ `//` Not to mention ♾️<b>D<samp>EV</samp>O<samp>PS</samp></b>♾️ &thinsp;&ndash;&thinsp; a separate software domain.
+<div align="right">↖️ <code>//</code> Not to mention ♾️<b>D<samp>EV</samp>O<samp>PS</samp></b>♾️ &thinsp;&ndash;&thinsp; a separate software domain.</div>
 
 <details><summary><ins>&nbsp;.. <b>or for personal aptitudes:</b>&nbsp;</ins> ➡️</summary>
 
@@ -199,7 +199,7 @@ from computer science`"((
 + <ins>euphoria and frustration tolerance</ins> (for all that above).
 </details>
 
-⬅️ ... easy to declare but **truly** tough to correspond to.
+<p align="right">⬅️ ... easy to declare but <b>truly</b> tough to correspond to.</p>
 
 **The Phenomenon of software architecture** is a collective rather than personal vision and fusion of the best design, development, and coding from multiple inputs, 
 leaving as few cavities of misconstruing and design anarchy as possible. If one can embrace a project, it's not the subject of Architecture.
