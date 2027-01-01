@@ -3,9 +3,9 @@
 
 <p align="right"><b>&ndash;</b>&nbsp;What is the difference between<br />a <i>markdown</i> newbie and an expert?<br /><b>&ndash;</b>&nbsp;Half an hour.</p>
 
-<sub>[![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)](#)</sub> is lightweight to learn and use, with plenty of guides and cheat sheets for advanced techniques.
+<sub><sub>[![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)](#)</sub></sub> is lightweight to learn and use, with plenty of guides and cheat sheets for advanced techniques.
 
-Despite building it in and assigning it the primary role in documentation, <sub>[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)</sub> itself doesn't render its site in markdown or a flavor. This markup and its dialects were never planned to provide rich content.
+Despite building it in and assigning it the primary role in documentation, <sub><sub>[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)</sub></sub> itself doesn't render its site in markdown or a flavor. This markup and its dialects were never planned to provide rich content.
 
 <table align="center"><tr></tr><tr><td>
     
@@ -180,4 +180,4 @@ Besides obvious gimmicks, some others require disclosure.
 
 🐝 ... _to be continued_ ... 🐝
 
-<div align="center">___________<br />🔚... 🌙 2025-2026.. <samp><b>Β</b>yteshausmeister</samp> </div>
+<div align="center">___________<br />🔚... 🌙 2025-2027.. <samp><b>Β</b>yteshausmeister</samp> </div>
