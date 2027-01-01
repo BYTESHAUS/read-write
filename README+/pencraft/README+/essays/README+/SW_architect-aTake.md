@@ -133,13 +133,13 @@ Extravagant (and still working) IT features are available for every developer; h
 
 ### Contrary to the evolution of building **<mark>programming disperses the classical figure of the architect</mark>** &ndash; allowing and demanding from **everybody** to <mark>zoom IN</mark> implementation details and <mark>zoom OUT</mark> concepts (up to top design).<sup>🔎</sup>
 
-<table><tr valign="center"><td>‼️</td><td>
+<table><tr valign="center"><td><picture><img alt="‼️" src="../../../../_rsc/_img/signs/exclamation/grey_45x290px.png" /></picture></td><td>
 
 <p align="center"><b>Neither skills parity nor full knowledge of each technology and methodology is assumed.</b></p>
 
-The bigger the project, the bigger the vertical&varr; and horizontal&harr; offsets of team members according to skills, talents, experience, and preferences, with or without role exchange.
+The bigger the project, the bigger the vertical<mark>&varr;</mark> and horizontal<mark>&harr;</mark> offsets of team members according to skills, talents, experience, and preferences, with or without role exchange.
 
-<p align="center">( <b>&varr;</b> between coding and design; &harr; within the technologies stack)</p>
+<p align="center">( <b><mark>&varr;</mark></b> between coding and design; <b><mark>&harr;</mark></b> within the technologies stack)</p>
 
 The "best" recipe of mashed design (puree) is to smear nitty-gritty over all developers' tables.
        
@@ -161,7 +161,7 @@ TECT** 🏖️`"(
 who boils down requirements to the systematic description`"))
 
    Conso("`**CONSULTANT**
-propagating portfolio of verified solutions to new applications`")
+propagating a portfolio of verified solutions to new applications`")
 
    dev["`**lead / senior**
 **DEVELOPER**`"]
@@ -170,7 +170,7 @@ propagating portfolio of verified solutions to new applications`")
 **project MANAGER**`"]
 
    Tutor("`**IT TUTOR** /
-**Technology EXTERT**
+**Technology EXPERT**
 proposing blueprints for the solution`")
 
    LibNav("`**LIBRARIAN** / 
@@ -245,5 +245,7 @@ title="Arc&nbsp; &nbsp; &nbsp;ARChitecture&#013;&#010;D&nbsp; &nbsp; &nbsp; &nbs
  (from which this essay descends) discriminates them as <a href="../../../../software/ArcDeco/README+/03.Stripes">kin or adjacent activities</a>.
  </td></tr></table>
 
-<div align="center">___________<br />&nbsp;🔚 &nbsp;🌘 <b>Β</b>ytesHausMeister 2023-2026 &nbsp; </sub><b>...</b></div>
-Image credit: AutoCAD, Microsoft, Lotus Corp., Oxford University Press, Addison-Wesley Professional, Tripadvisor, and Byteshausmeister
+<div align="center">___________<br />&nbsp;🔚 &nbsp;🌘 <b>Β</b>ytesHausMeister 2023-2027 </sub><b>...</b></div>
+
+&nbsp;[^LLM]
+[^LLM]: Image credit: AutoCAD, Microsoft, Lotus Corp., Oxford University Press, Addison-Wesley Professional, Tripadvisor, and Byteshausmeister
