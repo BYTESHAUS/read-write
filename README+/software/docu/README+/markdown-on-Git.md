@@ -5,11 +5,11 @@
 
 <sub><sub>[![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)](#)</sub></sub> is lightweight to learn and use, with plenty of guides and cheat sheets for advanced techniques.
 
-Despite building it in and assigning it the primary role in documentation, <sub><sub>[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)</sub></sub> itself doesn't render its site in markdown or a flavor. This markup and its dialects were never planned to provide rich content.
+Despite building it in and assigning it the primary role in documentation, <sub><sub>[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)</sub></sub> itself doesn't render its site in _markdown_ or a flavor. &mdash; This markup and its dialects were never planned to provide rich content.
 
-<table align="center"><tr></tr><tr><td>
+<table align="center"><tr></tr><tr><td><picture><img alt="&nbsp;HOWEVER!" src="../../../_rsc/_img/signs/wording/However/vert/deep-red_15x75px.png" /></picture></td><td>
     
-<h4 align="center"><samp>NEVERTHELESS</samp> if you need <mark>markdown</mark> beyond moderately formatted text,<br />here is my ounce of teaching illustrated by this repository.</h4>
+<h4 align="center">If you need <mark>markdown</mark> beyond moderately formatted text,<br />here is my ounce of teaching illustrated by this repository.</h4>
 
 </td></tr></table>
 
