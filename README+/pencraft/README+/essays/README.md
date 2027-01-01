@@ -46,4 +46,4 @@
   </tr>
 </table>
 
-🔚 🌒 2024-2026 ... some more in ➡️ [use-dev <mark><samp><b>TRIES</b></samp></mark>](https://github.com/BYTESHAUS/use-dev/blob/main/.github/README.md#highlights)
+🔚 🌒 2024-2027 ... some more in ➡️ [use-dev <mark><samp><b>TRIES</b></samp></mark>](https://github.com/BYTESHAUS/use-dev/blob/main/.github/README.md#highlights)
