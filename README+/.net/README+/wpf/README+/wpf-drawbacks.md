@@ -64,8 +64,8 @@ XML-based languages are bulky by their origin, and XAML goes even further. Many 
 
 ### Shortfall
 
-Out-of-the-box converters are occasional and literally undeveloped. 
-Not to sound unfounded, but that is what I would expect from subsystem creators ➡️ [Bool-to-Visibility](https://github.com/Kyriosity/use-dev/blob/main/src/TuttiFrutti/WinClay/Converters/bool2viz_improved.md).
+"Native" converters, available in the WPF framework, are occasional and literally undeveloped. 
+To avoid sound unfounded, that's what I would expect out-of-the-box ➡️ [Bool-to-Visibility](https://github.com/Kyriosity/use-dev/blob/main/src/TuttiFrutti/WinClay/Converters/bool2viz_improved.md).
 
 
 ### Soft-pedalling of errors
@@ -78,4 +78,4 @@ Converters fail silently, covering errors or prompting you to keep the debugger 
 |&thinsp;-&thinsp;- [MVVM](mvvm)
 
 _________\
-🔚 .. 2022-2026..
+🔚 .. 2022-2027..
