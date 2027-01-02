@@ -31,4 +31,4 @@
   <tr><td colspan="3"><h2 align="center"><ins>&thinsp;⬆️ 🧑‍💻 <a href="README+/contributors/README.md">&Copf;ONTRIBUTORs</a> 👩‍🔬 ⬆️&thinsp;</ins></h2></td></tr>
 </table>
 
-🔚 🌒 ..2024-2026.. 
+🔚 🌒 ..2024-2027.. 
