@@ -44,4 +44,4 @@ _**Kritik der praktischen Vernunft, 1788**_<sub>
 > [Christopher Strachey](contributors/README.md#christopher-strachey)
 
 ___________\
-2025-2026.. 🚧 TO be CONTINUED ... 🖋️ ..
+2025-2027.. 🚧 TO be CONTINUED ... 🖋️ ..
