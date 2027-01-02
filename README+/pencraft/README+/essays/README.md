@@ -15,6 +15,8 @@
         <br /><b>&Pscr;UNCHCARDS</b></a>
     </td>
         <td rowspan="5"><picture><img alt="&nbsp;BYTESHAUS" src="../../../_rsc/_img/logo/byteshaus/vert/basic-v750px.jpg" height="100%"/></picture></td>
+        <td rowspan="5" valign="bottom"> <picture><img src="../../../_rsc/_img/_nav/tiles/_ComingNext_200px.png" alt="&nbsp;Coming up next..." title="&nbsp;Next essay coming sooner or later.."/></picture>
+      <br /><b>? &Pscr;EN RESISTANCE ?</b></td>
                                  </tr><tr></tr><tr align="center">
     <td><!--                        ARCHITECT      --!>
       <a href="README+/SW_architect-aTake.md"><img src="../../../_rsc/_img/_nav/tiles/Architect_bw-200px.jpg" alt="&nbsp;U-Val" title="&nbsp;Finding Software Architect - a Take"/>
