@@ -1,12 +1,12 @@
-# Resources &nbsp;&mdash;&nbsp; &Ascr;rtistic and other non-code 
+# Resources &nbsp;&larr;&nbsp; &Ascr;rtistic and other non-code 
 
-> ### The non-code stuff in repositories here contains diverse pictures, snapshots, schemes, quotes, wiki references, and other materials, both borrowed (from 3D parties) and owned.
+> ### The non-code stuff in the repositories here contains diverse pictures, snapshots, schemes, quotes, wiki references, and other materials, both borrowed (from third parties) and owned.
 
 ## Own resources
 
 ✅ Persons can reproduce resources created/contributed here (such as collages, memes, or texts) without asking permission but explicitly referencing the GitHub profile.
 
-❌ Any usage by AI agents was never allowed.
+❌ Any usage by AI agents or LLM engines was never allowed.
 
 ## External resources
 
@@ -23,6 +23,7 @@ When possible, I refer to the source and/or attribute it to the author.
 * I couldn't trace the authors of certain images/texts. (&Ascr;lbeit archaeologists say that the origin of any can be found in cuneiform.) 
 * Some memes are too folk (public) or too old to be proprietary or copyright-protected.
 * Some famed images are utilized in collages for entertainment or presentation purposes only.
+* I haven't ever used so-called "**AI**" or LLMs in any form for the content and code here.
 
 ## Tools
 
@@ -35,4 +36,4 @@ The tools mostly utilized to stuff the repositories are:
 + and **GitHub**.
 
 ___________\
-🔚 2022-2026... for questions or demands: contact me through Git ... <samp><b>B</b>yteshausmeister</samp>
+🔚 2022-2027... for questions or demands, contact me through Git ... <samp><b>B</b>yteshausmeister</samp>
