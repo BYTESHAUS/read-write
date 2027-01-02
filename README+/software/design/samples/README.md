@@ -1,11 +1,11 @@
 <h1 align="right">Design &nbsp;&larr;&nbsp; M<samp>ODEl</samp> &thinsp;&rarr;&thinsp; &Sscr;<samp>AMPLES</samp> <sup>♟️</sup><samp>🧮</samp><sup>🎨</sup><sub>🧱</sub></h1>
 
-> ### The planning and presentation of general-purpose software features require both pictorial and [driving](../drive/README.md) playground for [modelling](../parts/README+/app-model.md) .
+> ### The planning and presentation of general-purpose software features require both a pictorial and [driving](../drive/README.md) playground for [modelling](../parts/README+/app-model.md).
 >
 > ### The following samples are here to serve us with inspiration and prototypes:
 
 ## &nbsp;
-# <a id="chess"/>♟️&thinsp;&Cscr;<samp>&thinsp;H&thinsp;E&thinsp;S&thinsp;S</samp> &nbsp;&ndash;&nbsp; [<ins>M<samp>ath</samp></ins>](#math) &nbsp;&ndash;&nbsp; [<ins>I<samp>mages</ins></samp>](#images) &nbsp;&ndash;&nbsp; [<ins>S<samp>tills</samp></ins>](#stills)
+# <a id="chess"/>[]()♟️&thinsp;&Cscr;<samp>&thinsp;H&thinsp;E&thinsp;S&thinsp;S</samp> &nbsp;&ndash;&nbsp; [<ins>M<samp>ath</samp></ins>](#math) &nbsp;&ndash;&nbsp; [<ins>I<samp>mages</ins></samp>](#images) &nbsp;&ndash;&nbsp; [<ins>S<samp>tills</samp></ins>](#stills)
 
 <p dir=rtl><b>.Chess speaks for itself</b><br /><i>Hans Moke Niemann, GM, 2022</i></p>
 
@@ -17,12 +17,12 @@ The conventional record of moves allows one to track a finished or in-progress g
 
 ### Value-action substitution
 
-A game "macro" can be either moves (*actions* that change the board) or alternating board layout (*value*, which moves result). 
+A game "macro" can be either moves (*actions* that change the board) or alternating board layouts (*value*, which moves result). 
 The layout can be reproduced from moves and vice versa; thus mixed notation can also serve (though extraordinarily).
 
 ### Multiuser
 
-Chess assumes two (i.e., a multiplayer application), who make moves in turn or decide to end the game, but there's a judge and timer, who follow the game and may change its progress.
+Chess assumes two (i.e. a multiplayer application), who make moves in turn or decide to end the game, but there's a judge and timer, who follow the game and may change its progress.
 Thus, any action (start, move, resign, undo) requires the approval or notification of others.
 
 ### Multi-value note of the _move_
@@ -48,7 +48,7 @@ Concise notation of moves and layout could allow IBM&nbsp;305 RAMAC in 1957 to m
 
 The study of logic and **math** with its formalism has predetermined programming. As hardware could run decent algebra instructions, low- and high-level languages on it could render fundamental mathematical functions for programmers.
 
-More specific functions can be found in external libraries, and if not, are the subject of tailored development: from a casual task for non-mathematicians to scientific theses (as some _computer-assisted-proofs_). 
+More specific functions can be found in external libraries, and if not, are the subject of tailored development: from a casual task for non-mathematicians to scientific theses (as some _ computer-assisted proofs_). 
 
 * Arguments and results of functions are not only numbers but also compound and highly abstract structures. 
 * A simple or not formula may spare loads of modification storage and still be swift. 
@@ -69,7 +69,7 @@ Parallelization (multi-threading) of algorithms, when applicable, tangibly speed
 
 <p dir=rtl><b>,When I am in a painting<br>.I'm not aware of what I'm doing</b><br><i>Jackson Pollock (1912-1956) </i></p>
 
-Editor of **raster images** is the richest and most multifaceted support for thinking in application design: presentation, processing, and persistence. 
+The editor of **raster images** is the richest and most multifaceted support for thinking in application design: presentation, processing, and persistence. 
 All three of these ask for optimization (equally logical and tricky).
 
 Maps of pixels range from grayscale thumbnails to giant high-density multi-layered canvases or animations. 
@@ -100,15 +100,15 @@ Writing/books may be a perfect case, and the neighbor repo use-dev➡️ explore
 
 Developers can select a sample or model that fits the features under development and implement (or reuse) prototypes with tests. 
 
-> ### However, put them all together on the mental green field of a growing application to plan:
+> ### However, put them all together on the mental greenfield of a growing application to plan:
 
 + parallelism and asynchrony,
 + undo-redo,
 + conversions, as of [physical units](https://github.com/BYTESHAUS/use-dev/blob/main/README+/parts/MultifacetVal/README.md) or multi-cultural UI.
 
-and mix them (_e.g._, async undo-redo,  or multi-cultural as units).
+and mix them (_e.g._, async undo-redo,  or multicultural as units).
 
 </td></tr></table>
 
 ___________\
-🔚 🌕 <samp>2023-2026.. **B**yteshausmeister</samp>
+🔚 🌕 <samp>2023-2027.. **B**yteshausmeister</samp>
